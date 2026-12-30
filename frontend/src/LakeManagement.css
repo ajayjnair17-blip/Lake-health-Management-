@@ -1,0 +1,304 @@
+
+/* =====================================
+   LAKE MANAGEMENT - PREMIUM DARK THEME
+===================================== */
+
+.lake-management {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #e2e8f0;
+}
+
+/* PAGE HEADING */
+
+.lake-heading,
+.lake-list-heading,
+.lake-card-top,
+.lake-form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.lake-heading h1 {
+  color: #f1f5f9;
+}
+
+.lake-heading p,
+.lake-list-heading p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* FORM AND LIST PANELS */
+
+.lake-form,
+.lake-list {
+  background: #131e2d;
+  border: 1px solid #26364a;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.lake-form h2,
+.lake-list h2 {
+  font-size: 17px;
+  color: #f1f5f9;
+  margin-top: 0;
+}
+
+/* FORM TITLE */
+
+.form-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.form-title button {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.form-title button:hover {
+  color: #34d399;
+}
+
+/* FORM GRID */
+
+.lake-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.lake-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #cbd5e1;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* INPUTS */
+
+.lake-form input,
+.lake-form textarea {
+  width: 100%;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 12px;
+  font: inherit;
+  font-size: 13px;
+  background: #0b1220;
+  color: #e2e8f0;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.lake-form input::placeholder,
+.lake-form textarea::placeholder {
+  color: #64748b;
+}
+
+.lake-form input:focus,
+.lake-form textarea:focus {
+  outline: none;
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.12);
+}
+
+.lake-form input[type="number"] {
+  appearance: textfield;
+}
+
+.lake-form input[type="date"] {
+  color-scheme: dark;
+}
+
+.description-field {
+  margin-top: 18px;
+}
+
+/* FORM BUTTONS */
+
+.lake-form-actions {
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.cancel-button {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 12px 18px;
+  color: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cancel-button:hover {
+  background: #334155;
+  color: #ffffff;
+}
+
+/* EMPTY STATE */
+
+.lake-empty {
+  min-height: 230px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  color: #64748b;
+}
+
+.lake-empty svg {
+  color: #34d399;
+  margin-bottom: 10px;
+}
+
+.lake-empty h3 {
+  color: #e2e8f0;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.lake-empty p {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* LAKE CARDS */
+
+.lake-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.lake-card {
+  background: #172536;
+  border: 1px solid #2b4054;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.2s ease,
+              border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.lake-card:hover {
+  transform: translateY(-3px);
+  border-color: #10b981;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.lake-card-top {
+  margin-bottom: 12px;
+}
+
+.lake-card-top svg {
+  color: #34d399;
+}
+
+.lake-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.lake-actions button {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 7px;
+  padding: 7px;
+  cursor: pointer;
+  color: #34d399;
+  transition: all 0.2s ease;
+}
+
+.lake-actions button:hover {
+  background: #065f46;
+  border-color: #10b981;
+  color: #ffffff;
+}
+
+.lake-actions button:last-child {
+  color: #f87171;
+}
+
+.lake-actions button:last-child:hover {
+  background: #7f1d1d;
+  border-color: #ef4444;
+  color: #ffffff;
+}
+
+.lake-card h3 {
+  color: #f1f5f9;
+  font-size: 16px;
+  margin: 12px 0 8px;
+}
+
+.lake-card p,
+.lake-card small {
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.lake-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0;
+  font-size: 11px;
+  color: #cbd5e1;
+}
+
+.lake-details span {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 6px 9px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .lake-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .lake-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lake-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .lake-form,
+  .lake-list {
+    padding: 17px;
+  }
+
+  .lake-card {
+    padding: 16px;
+  }
+
+  .lake-form-actions {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,3 @@
+gas,period_or_statistic,minimum,maximum,units,notes,source_page
+CH4,all_observations_range,1.63,2144.05,nmol L-1,Reported concentration range; not a flux,10
+N2O,all_observations_range,0.16,284.53,nmol L-1,Reported concentration range; not a flux,10

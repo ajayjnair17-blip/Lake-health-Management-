@@ -1,0 +1,26 @@
+Variable Name,Description,Unit
+StationName,Name of sampling site,unitless
+StationWaterDepth_m,Sampling site depth,m
+lon_WGS84,Longitude,decimal degrees
+lat_WGS84,Latitude,decimal degrees
+DepthStrata,Depth stratum from GRTS survey design,"shallow (0-10m), middle (10-20m), deep ( > 20m)"
+CH4_diffusion,CH4 diffusive flux,mg C m-2 d-1
+CO2_diffusion,CO2 diffusive flux,mg C m-2 d-1
+CH4_ebullition,CH4 ebullitive flux,mg C m-2 d-1
+surface_Temperature_degC,Water temperature at surface of sampling site,degrees C
+surface_DO_mgL,Dissolved oxygen at surface of sampling site,mg/L
+surface_Conductivity_uScm,Conductivity at surface of sampling site,µS/cm
+surface_pH,pH at surface of sampling site,pH
+surface_Turbidity_FNU,Turbidity at surface of sampling site,FNU
+surface_Chlorophyll_RFU,Chlorophyll-a from sonde at surface of sampling site,RFU
+bottom_Temperature_degC,Water temperature at bottom of sampling site,degrees C
+bottom_DO_mgL,Dissolved oxygen at bottom of sampling site,mg/L
+bottom_Conductivity_uScm,Conductivity at bottom of sampling site,µS/cm
+bottom_pH,pH at bottom of sampling site,pH
+bottom_Turbidity_FNU,Turbidity at bottom of sampling site,FNU
+bottom_Chlorophyll_RFU,Chlorophyll-a from sonde at bottom of sampling site,RFU
+chlorophyll_extraction_ugL,Chlorophyll-a from extraction at surface of sampling site,µg/L
+DO_saturation_surface,Dissolved oxygen saturation at surface of sampling site,%
+Distance_from_Dam_km_0.0005res,Distance upstream from the dam,km
+Distance_from_Perimeter_km,Distance to perimeter of reservoir,km
+Distance_from_Nearest_Inflow_km,Distance to nearest inflow,km

@@ -1,0 +1,12 @@
+ASHTAMUDI LAKE PUBLISHED DATA ANALYSIS
+=======================================================
+Source records analysed: 14
+Flux records: 12
+Concentration records: 2
+
+SCIENTIFIC NOTES:
+- Published summary statistics, not raw station-level observations.
+- CH4 and N2O fluxes represent diffusive air-water exchange.
+- Concentrations and fluxes are separate measurements.
+- No CO2 measurements are included in this dataset.
+- These records are not suitable as direct ML training observations.

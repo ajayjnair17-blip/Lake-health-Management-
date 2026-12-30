@@ -1,0 +1,5 @@
+gas,period_or_statistic,value,units,notes,source_page
+CH4,diurnal_13:00,51.93,µmol m-2 day-1,Reported secondary midday CH4 flux peak,9
+CH4,diurnal_19:00,263.62,µmol m-2 day-1,Reported evening CH4 flux maximum,9
+N2O,diurnal_13:00,2.53,µmol m-2 day-1,Reported midday N2O flux pulse,9
+N2O,diurnal_19:00,9.19,µmol m-2 day-1,Reported evening N2O flux maximum,9

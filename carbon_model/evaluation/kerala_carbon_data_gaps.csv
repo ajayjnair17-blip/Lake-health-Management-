@@ -1,0 +1,5 @@
+gas,required_measurement,unit,kerala_status,next_action
+CO2,Diffusive air-water flux,mgC/m2/day or documented equivalent,Missing from available project datasets,Find published Kerala CO2 flux measurements
+CH4,Diffusive flux,Documented flux unit,Ashtamudi published summary available,Seek raw station-level observations
+CH4,Ebullitive flux,Documented flux unit,Not available in current Kerala files,Find Kerala ebullition measurements
+N2O,Diffusive air-water flux,Documented flux unit,Ashtamudi published summary available,Seek raw station-level observations

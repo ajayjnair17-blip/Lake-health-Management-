@@ -1,0 +1,22 @@
+Point,Parameter,count,min,max,mean,median
+ashtamudi,Ammonical-N,119,0.31,0.39,0.367,0.37
+ashtamudi,BOD,119,4.32,7.93,6.813,7.01
+ashtamudi,Conductivity,119,21638.0,28623.0,25965.681,26256.0
+ashtamudi,Dissolved O2,119,3.83,4.74,4.382,4.37
+ashtamudi,Total Suspended Solids,119,1968.1,2974.6,2604.818,2615.6
+ashtamudi,Turbidity,119,1.37,2.37,1.673,1.65
+ashtamudi,pH,119,7.13,7.46,7.384,7.4
+sasthamcotta,Ammonical-N,108,0.3,0.36,0.314,0.31
+sasthamcotta,BOD,108,1.36,1.5,1.446,1.45
+sasthamcotta,Conductivity,108,3084.0,4673.0,3390.037,3314.5
+sasthamcotta,Dissolved O2,108,7.02,7.18,7.155,7.16
+sasthamcotta,Total Suspended Solids,108,57.3,61.5,58.299,58.2
+sasthamcotta,Turbidity,108,2.43,2.73,2.541,2.53
+sasthamcotta,pH,108,7.05,7.12,7.064,7.06
+vembanad,Ammonical-N,100,0.28,0.35,0.339,0.34
+vembanad,BOD,100,2.07,2.71,2.173,2.16
+vembanad,Conductivity,100,10171.0,13200.0,10769.02,10736.5
+vembanad,Dissolved O2,100,5.48,6.06,5.964,5.97
+vembanad,Total Suspended Solids,100,22.7,28.7,27.195,27.3
+vembanad,Turbidity,100,2.63,3.11,2.973,2.98
+vembanad,pH,100,7.34,7.36,7.35,7.35

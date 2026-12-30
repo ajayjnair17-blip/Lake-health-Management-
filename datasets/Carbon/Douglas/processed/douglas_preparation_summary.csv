@@ -1,0 +1,4 @@
+Target,Records,Missing_Targets,Mean,Minimum,Maximum,Unit
+CO2_diffusion,201,0,-417.29111139940295,-1240.291434,3280.580162,mg C/m2/day
+CH4_diffusion,200,0,8.54683298356,0.256147361,85.35349927,mg C/m2/day
+CH4_ebullition,174,0,10.98416156362069,0.0,508.5773702,mg C/m2/day

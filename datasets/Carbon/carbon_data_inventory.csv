@@ -1,0 +1,16 @@
+
+source_id,source_name,location,gas,measurement_type,unit,data_level,availability,project_use,limitations
+ASHT-01,Ashtamudi published research,Ashtamudi Kerala,CH4,Diffusive air-water flux,umol m-2 day-1,Published summary,Available,Kerala reference,Not raw station observations; not direct ML training data
+ASHT-02,Ashtamudi published research,Ashtamudi Kerala,N2O,Diffusive air-water flux,umol m-2 day-1,Published summary,Available,Kerala reference,Not raw station observations; not direct ML training data
+ASHT-03,Ashtamudi published research,Ashtamudi Kerala,CH4,Water concentration,nmol L-1,Published range,Available,Concentration reference,Not flux
+ASHT-04,Ashtamudi published research,Ashtamudi Kerala,N2O,Water concentration,nmol L-1,Published range,Available,Concentration reference,Not flux
+BAL-01,LBA-ECO LC-07,Balbina Brazil,CO2,Total reservoir flux,mgC m-2 day-1,Research observations,Available,Exploratory model research,Not validated for Kerala
+BAL-02,LBA-ECO LC-07,Balbina Brazil,CH4,Total reservoir flux,mgC m-2 day-1,Research observations,Available,Exploratory model research,Not validated for Kerala
+BAL-03,LBA-ECO LC-07,Balbina Brazil,CO2 and CH4,Dissolved concentration,mgC m-3,Research observations,Available,Exploratory predictor research,Concentration is not flux
+DOU-01,Douglas Reservoir spatial survey,Douglas USA,CO2,Diffusive flux,mgC m-2 day-1,Spatial observations,Available,Independent model research,Not validated for Kerala
+DOU-02,Douglas Reservoir spatial survey,Douglas USA,CH4,Diffusive flux,mgC m-2 day-1,Spatial observations,Available,Independent model research,Not validated for Kerala
+DOU-03,Douglas Reservoir spatial survey,Douglas USA,CH4,Ebullitive flux,mgC m-2 day-1,Spatial observations,Available,Pathway comparison,Not automatically equivalent to Balbina funnel flux
+CWRDM-01,CWRDM published research,Kerala coastal wetlands,CH4 and N2O,Research measurements,Refer to publications,Published papers,Publications identified,Kerala scientific reference,Raw data not currently available
+CWRDM-02,CWRDM research,Kerala coastal wetlands,CO2,Research measurements,Refer to publications,Manuscript under review,Not publicly available,Future Kerala reference,Do not assume data availability
+KER-01,Kerala wetland water quality dataset,Ashtamudi Sasthamcotta Vembanad,Not measured,Water quality parameters,Various,Environmental observations,Available,Potential contextual predictors,Does not provide carbon flux targets
+COCHIN-2026,Cochin Estuary GHG research 2026,Vembanad-Cochin Kerala,CO2 CH4 and N2O,Diffusive air-water flux and dissolved gas concentration,Gas-specific units,Published summary and station-level data on request,Paper available archive access not verified,Kerala-specific scientific reference,Three surveys in 2012 six stations no ebullition measurements

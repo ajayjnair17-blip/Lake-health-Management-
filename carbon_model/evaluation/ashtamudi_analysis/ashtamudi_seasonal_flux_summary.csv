@@ -1,0 +1,7 @@
+gas,period_or_statistic,value,standard_deviation,minimum,maximum,units,notes,source_page
+CH4,pre-monsoon_mean,47.03,97.54,,,µmol m-2 day-1,Seasonal mean ± SD; diffusive air-water flux,9
+CH4,monsoon_mean,102.87,91.99,,,µmol m-2 day-1,Seasonal mean ± SD; diffusive air-water flux,9
+CH4,post-monsoon_mean,224.65,286.38,1.71,1150.96,µmol m-2 day-1,Seasonal mean ± SD; reported range applies to post-monsoon CH4 flux,9
+N2O,pre-monsoon_mean,0.69,1.79,,,µmol m-2 day-1,Seasonal mean ± SD; diffusive air-water flux,9
+N2O,monsoon_mean,4.58,11.42,,,µmol m-2 day-1,Seasonal mean ± SD; diffusive air-water flux,9
+N2O,post-monsoon_mean,2.4,5.23,,,µmol m-2 day-1,Seasonal mean ± SD; diffusive air-water flux,9

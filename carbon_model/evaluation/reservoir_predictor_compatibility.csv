@@ -1,0 +1,6 @@
+Environmental_Variable,Balbina_Column,Douglas_Column,Balbina_Unit,Douglas_Unit,Balbina_Column_Available,Douglas_Column_Available,Balbina_Valid_Records,Douglas_Valid_Records,Compatibility
+Surface dissolved oxygen,Conc_O2_surface,surface_DO_mgL,mg/L - verify source,mg/L,True,True,71,201,Potentially compatible - verify definitions
+Bottom dissolved oxygen,Conc_O2_bottom,bottom_DO_mgL,mg/L - verify source,mg/L,True,True,71,195,Potentially compatible - verify definitions
+Surface temperature,T_water_surface,surface_Temperature_degC,degrees C - verify source,degrees C,True,True,71,201,Potentially compatible - verify definitions
+Bottom temperature,T_water_bottom,bottom_Temperature_degC,degrees C - verify source,degrees C,True,True,71,195,Potentially compatible - verify definitions
+Water depth,Depth_water,StationWaterDepth_m,m - verify source,m,True,True,71,201,Potentially compatible - verify definitions

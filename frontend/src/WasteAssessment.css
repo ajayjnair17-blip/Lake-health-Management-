@@ -1,0 +1,559 @@
+
+/* =========================================
+   WASTE ASSESSMENT - PREMIUM DARK THEME
+========================================= */
+
+.waste-page {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  color: #e2e8f0;
+}
+
+/* PAGE HEADING */
+
+.waste-heading,
+.waste-form-heading,
+.waste-records-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.waste-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.waste-eyebrow {
+  color: #34d399;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.waste-heading h1 {
+  font-size: 29px;
+  margin: 7px 0;
+  color: #f1f5f9;
+}
+
+.waste-heading p,
+.waste-form-heading p,
+.waste-records-heading p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* BUTTONS */
+
+.waste-primary-button,
+.waste-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border-radius: 8px;
+  padding: 12px 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.waste-primary-button {
+  background: #059669;
+  color: #ffffff;
+  border: 1px solid #059669;
+}
+
+.waste-primary-button:hover {
+  background: #047857;
+  border-color: #047857;
+}
+
+.waste-secondary-button {
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #34d399;
+}
+
+.waste-secondary-button:hover {
+  background: #26374a;
+  border-color: #10b981;
+}
+
+.waste-primary-button:disabled,
+.waste-secondary-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* SUMMARY CARDS */
+
+.waste-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.waste-summary-card {
+  background: #131e2d;
+  border: 1px solid #26364a;
+  border-radius: 13px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transition: 0.2s ease;
+}
+
+.waste-summary-card:hover {
+  transform: translateY(-3px);
+  border-color: #10b981;
+}
+
+.waste-summary-card > span {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.waste-summary-card strong {
+  font-size: 27px;
+  color: #f1f5f9;
+}
+
+.waste-summary-card small {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.waste-summary-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.13);
+  color: #34d399;
+}
+
+.solid-icon {
+  background: rgba(245, 158, 11, 0.13);
+  color: #fbbf24;
+}
+
+.organic-icon {
+  background: rgba(59, 130, 246, 0.13);
+  color: #60a5fa;
+}
+
+.lake-icon {
+  background: rgba(132, 204, 22, 0.13);
+  color: #a3e635;
+}
+
+/* NOTIFICATIONS */
+
+.waste-notice,
+.waste-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 9px;
+  background: rgba(245, 158, 11, 0.09);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  font-size: 13px;
+}
+
+.waste-notice p {
+  margin: 5px 0 0;
+  color: #fcd34d;
+}
+
+.waste-message {
+  display: block;
+  background: rgba(239, 68, 68, 0.1);
+  color: #f87171;
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+/* FORM AND RECORD PANELS */
+
+.waste-form-panel,
+.waste-records-panel {
+  background: #131e2d;
+  border: 1px solid #26364a;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.waste-form-heading {
+  margin-bottom: 22px;
+}
+
+.waste-form-heading h2,
+.waste-records-heading h2 {
+  font-size: 18px;
+  margin: 0 0 6px;
+  color: #f1f5f9;
+}
+
+.waste-close-button {
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #94a3b8;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.waste-close-button:hover {
+  color: #34d399;
+  border-color: #10b981;
+}
+
+/* FORM FIELDS */
+
+.waste-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.waste-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.waste-field label {
+  font-size: 12px;
+  font-weight: 650;
+  color: #cbd5e1;
+}
+
+.waste-field input,
+.waste-field select,
+.waste-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #0b1220;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 13px;
+  color: #e2e8f0;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.waste-field input::placeholder,
+.waste-field textarea::placeholder {
+  color: #64748b;
+}
+
+.waste-field select option {
+  background: #131e2d;
+  color: #e2e8f0;
+}
+
+.waste-field input:focus,
+.waste-field select:focus,
+.waste-field textarea:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.12);
+}
+
+.waste-field input[type="date"] {
+  color-scheme: dark;
+}
+
+.waste-field textarea {
+  resize: vertical;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* FORM BUTTONS */
+
+.waste-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+
+.waste-cancel-button {
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #cbd5e1;
+  border-radius: 8px;
+  padding: 11px 17px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.waste-cancel-button:hover {
+  background: #334155;
+  color: #ffffff;
+}
+
+/* RECORDS TABLE */
+
+.waste-records-heading {
+  margin-bottom: 20px;
+}
+
+.waste-records-heading > span {
+  background: rgba(16, 185, 129, 0.12);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.waste-empty-state {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #64748b;
+  text-align: center;
+}
+
+.waste-empty-state svg {
+  color: #34d399;
+}
+
+.waste-empty-state strong {
+  color: #e2e8f0;
+}
+
+.waste-empty-state p {
+  font-size: 12px;
+  margin: 0;
+  color: #94a3b8;
+}
+
+.waste-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+.waste-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+.waste-table th {
+  text-align: left;
+  background: #1e293b;
+  color: #94a3b8;
+  padding: 14px 12px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.waste-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #26364a;
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.waste-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.waste-table tbody tr:hover {
+  background: #172536;
+}
+
+.waste-category-tag {
+  background: rgba(16, 185, 129, 0.12);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 20px;
+  padding: 5px 9px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.waste-delete-button {
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  background: rgba(239, 68, 68, 0.1);
+  color: #f87171;
+  border-radius: 7px;
+  width: 34px;
+  height: 34px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.waste-delete-button:hover {
+  background: #7f1d1d;
+  border-color: #ef4444;
+  color: #ffffff;
+}
+
+/* CSV IMPORT */
+
+.waste-csv-format {
+  background: #172536;
+  border: 1px solid #2b4054;
+  border-radius: 8px;
+  padding: 14px;
+  margin: 15px 0;
+  font-size: 12px;
+}
+
+.waste-csv-format p {
+  overflow-wrap: anywhere;
+  margin: 8px 0;
+  color: #34d399;
+  font-family: monospace;
+}
+
+.waste-csv-format small {
+  color: #94a3b8;
+}
+
+.waste-csv-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.waste-csv-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 650;
+  color: #cbd5e1;
+}
+
+.waste-csv-fields input,
+.waste-csv-fields select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #0b1220;
+  color: #e2e8f0;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.waste-csv-fields input:focus,
+.waste-csv-fields select:focus {
+  outline: none;
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.12);
+}
+
+/* EDIT AND DELETE ACTIONS */
+
+.waste-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.waste-edit-button,
+.waste-delete-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.waste-edit-button {
+  background: rgba(59, 130, 246, 0.12);
+  color: #60a5fa;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.waste-edit-button:hover {
+  background: #1e40af;
+  color: #ffffff;
+}
+
+.waste-action-buttons .waste-delete-button {
+  background: rgba(239, 68, 68, 0.1);
+  color: #f87171;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.waste-action-buttons .waste-delete-button:hover {
+  background: #7f1d1d;
+  color: #ffffff;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .waste-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .waste-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .waste-heading-actions {
+    width: 100%;
+  }
+
+  .waste-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+
+  .waste-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .waste-form-panel,
+  .waste-records-panel {
+    padding: 16px;
+  }
+
+  .waste-csv-fields {
+    grid-template-columns: 1fr;
+  }
+}

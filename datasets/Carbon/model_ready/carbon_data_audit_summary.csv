@@ -1,0 +1,5 @@
+dataset,records,duplicates,missing_values,valid_targets,missing_targets
+Reservoir CO2,71,0,74,71,0
+Reservoir CH4,71,0,74,71,0
+Downstream CO2,49,0,24,49,0
+Downstream CH4,49,0,24,49,0

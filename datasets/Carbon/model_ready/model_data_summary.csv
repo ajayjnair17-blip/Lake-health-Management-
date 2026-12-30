@@ -1,0 +1,5 @@
+dataset,target,unit,records
+Reservoir CO2,Flux_CO2_total,mgC/m2/day,71
+Reservoir CH4,Flux_CH4_total,mgC/m2/day,71
+Downstream CO2,Flux_CO2,mgC/m2/hour,49
+Downstream CH4,Flux_CH4,mgC/m2/hour,49

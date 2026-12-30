@@ -1,0 +1,598 @@
+/* ==========================================
+   ECOLAKE - PREMIUM DARK CARBON DASHBOARD
+   PART 1: PAGE, SELECTOR AND SUMMARY
+========================================== */
+
+.carbon-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 32px;
+  background: #0b1220;
+  color: #e5edf5;
+  box-sizing: border-box;
+  font-family: Inter, "Segoe UI", sans-serif;
+}
+
+.carbon-page * {
+  box-sizing: border-box;
+}
+
+.carbon-page h1,
+.carbon-page h2,
+.carbon-page h3 {
+  color: #f1f5f9;
+  letter-spacing: -0.4px;
+}
+
+.carbon-page p {
+  color: #94a3b8;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+
+/* PAGE HEADER */
+
+.carbon-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding: 28px 30px;
+  background: linear-gradient(
+    120deg,
+    #142b38,
+    #102a32 55%,
+    #123d39
+  );
+  border: 1px solid #24504b;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.carbon-page-header h1 {
+  font-size: 30px;
+  font-weight: 750;
+  margin: 9px 0;
+  color: #f8fafc;
+}
+
+.carbon-page-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #a9c5c1;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: #34d399;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* MAIN PANELS */
+
+.carbon-panel {
+  width: 100%;
+  padding: 25px;
+  margin-bottom: 24px;
+  background: #131e2d;
+  border: 1px solid #26364a;
+  border-radius: 17px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.13);
+}
+
+.carbon-panel h2 {
+  font-size: 21px;
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.carbon-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.carbon-panel-heading > svg {
+  flex-shrink: 0;
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.12);
+  padding: 10px;
+  width: 45px;
+  height: 45px;
+  border-radius: 13px;
+}
+
+/* LAKE SELECTOR */
+
+.carbon-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 600px;
+  margin-top: 22px;
+}
+
+.carbon-form-group label {
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.carbon-form-group select {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 17px;
+  border: 1px solid #365267;
+  border-radius: 11px;
+  background: #0c1725;
+  color: #f1f5f9;
+  font-size: 14px;
+  font-weight: 600;
+  outline: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.carbon-form-group select:hover {
+  border-color: #34d399;
+}
+
+.carbon-form-group select:focus {
+  border-color: #34d399;
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.13);
+}
+
+.carbon-form-group select option {
+  background: #131e2d;
+  color: #f1f5f9;
+  padding: 12px;
+}
+
+/* SELECTED LAKE */
+
+.carbon-lake-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 15px 17px;
+  border: 1px solid #23634f;
+  border-radius: 11px;
+  background: rgba(16, 185, 129, 0.09);
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.carbon-lake-info svg {
+  color: #34d399;
+  flex-shrink: 0;
+}
+
+.carbon-lake-info strong {
+  color: #6ee7b7;
+}
+
+/* SUMMARY GRID */
+
+.carbon-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 22px 0 28px;
+}
+
+.carbon-summary-card {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 23px;
+  background: linear-gradient(
+    145deg,
+    #172638,
+    #132131
+  );
+  border: 1px solid #2b4054;
+  border-radius: 15px;
+  transition: 0.25s ease;
+}
+
+.carbon-summary-card:hover {
+  transform: translateY(-3px);
+  border-color: #27856b;
+}
+
+.carbon-summary-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: rgba(16, 185, 129, 0.13);
+  color: #34d399;
+}
+
+.carbon-summary-card span {
+  display: block;
+  color: #a8b8c9;
+  font-size: 12px;
+  margin-bottom: 7px;
+}
+
+.carbon-summary-card strong {
+  display: block;
+  color: #f8fafc;
+  font-size: 28px;
+  font-weight: 750;
+}
+
+.carbon-summary-card small {
+  display: block;
+  color: #8295a9;
+  margin-top: 5px;
+  font-size: 11px;
+}
+
+/* EMPTY STATES */
+
+.carbon-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 35px 20px;
+  margin-top: 20px;
+  border: 1px dashed #38516a;
+  border-radius: 13px;
+  background: rgba(15, 23, 42, 0.5);
+}
+
+.carbon-empty-state > svg {
+  color: #34d399;
+  margin-bottom: 12px;
+}
+
+.carbon-empty-state h3 {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.carbon-empty-state p {
+  max-width: 500px;
+  font-size: 13px;
+  margin: 5px 0;
+}
+/* ==========================================
+   PART 2: EMISSION CARDS, RECORDS AND DETAILS
+========================================== */
+
+/* WASTE AND EMISSION GRID */
+
+.carbon-waste-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+  margin-top: 20px;
+}
+
+.carbon-waste-card {
+  min-width: 0;
+  padding: 22px;
+  background: linear-gradient(
+    145deg,
+    #192a3c,
+    #142333
+  );
+  border: 1px solid #2b4054;
+  border-radius: 14px;
+  transition: 0.25s ease;
+}
+
+.carbon-waste-card:hover {
+  transform: translateY(-3px);
+  border-color: #27856b;
+}
+
+.carbon-waste-card > svg {
+  color: #34d399;
+  width: 25px;
+  height: 25px;
+  margin-bottom: 12px;
+}
+
+.carbon-waste-card h3 {
+  color: #b9c8d8;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 5px 0 12px;
+}
+
+.carbon-waste-card strong {
+  display: block;
+  color: #6ee7b7;
+  font-size: 25px;
+  font-weight: 750;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.carbon-waste-card small {
+  display: block;
+  color: #8295a9;
+  margin-top: 8px;
+  font-size: 11px;
+}
+
+/* HIGHLIGHTED EMISSION TOTAL */
+
+.carbon-highlight-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 25px;
+  margin-top: 20px;
+  background: linear-gradient(
+    115deg,
+    #123c37,
+    #174b42,
+    #163b42
+  );
+  border: 1px solid #287b66;
+  border-radius: 15px;
+}
+
+.carbon-highlight-card span {
+  display: block;
+  color: #b5d9ce;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.carbon-highlight-card strong {
+  display: block;
+  color: #6ee7b7;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.carbon-highlight-card small {
+  display: block;
+  color: #a4c9bd;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.carbon-highlight-card > svg {
+  width: 42px;
+  height: 42px;
+  color: #6ee7b7;
+  flex-shrink: 0;
+}
+
+/* RECORD LIST */
+
+.carbon-waste-list {
+  margin-top: 25px;
+}
+
+.carbon-waste-list h3 {
+  color: #e2eaf3;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.carbon-record-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 20px;
+  margin-bottom: 12px;
+  background: #101b29;
+  border: 1px solid #293b50;
+  border-radius: 12px;
+  transition: 0.2s ease;
+}
+
+.carbon-record-card:hover {
+  border-color: #287b66;
+  background: #142536;
+}
+
+.carbon-record-card > div:first-child {
+  min-width: 0;
+  flex: 1;
+}
+
+.carbon-record-card > div:first-child strong {
+  display: block;
+  color: #e5edf5;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.carbon-record-card p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 5px 0;
+}
+
+.carbon-record-card small {
+  color: #8295a9;
+  font-size: 11px;
+}
+
+.carbon-record-value {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.carbon-record-value strong {
+  color: #6ee7b7;
+  font-size: 18px;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+.carbon-record-value small {
+  color: #8fa3b6;
+  font-size: 11px;
+}
+
+/* PREDICTION AND METHODOLOGY NOTES */
+
+.carbon-prediction-note {
+  padding: 14px 17px;
+  margin-top: 20px;
+  background: rgba(30, 64, 87, 0.28);
+  border-left: 3px solid #34d399;
+  border-radius: 7px;
+  color: #a8bacb !important;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* METHODOLOGY */
+
+.carbon-methodology-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.carbon-methodology-list .carbon-record-card {
+  margin-bottom: 0;
+}
+
+.carbon-methodology-list .carbon-record-card p {
+  margin-bottom: 0;
+}
+
+/* GENERAL SECTION SPACING */
+
+.carbon-page > section {
+  scroll-margin-top: 25px;
+}
+
+.carbon-page .eyebrow + h2 {
+  margin-top: 9px;
+}
+
+.carbon-page .carbon-panel > h2 {
+  margin-bottom: 15px;
+}
+
+/* SCROLLBAR */
+
+.carbon-page {
+  scrollbar-width: thin;
+  scrollbar-color: #365267 #0b1220;
+}
+
+.carbon-page::-webkit-scrollbar {
+  width: 8px;
+}
+
+.carbon-page::-webkit-scrollbar-track {
+  background: #0b1220;
+}
+
+.carbon-page::-webkit-scrollbar-thumb {
+  background: #365267;
+  border-radius: 10px;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 1050px) {
+  .carbon-page {
+    padding: 23px;
+  }
+
+  .carbon-summary-grid,
+  .carbon-waste-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .carbon-page-header h1 {
+    font-size: 26px;
+  }
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 650px) {
+  .carbon-page {
+    padding: 15px;
+  }
+
+  .carbon-page-header {
+    padding: 21px;
+    margin-bottom: 20px;
+  }
+
+  .carbon-page-header h1 {
+    font-size: 23px;
+  }
+
+  .carbon-panel {
+    padding: 18px;
+    margin-bottom: 17px;
+  }
+
+  .carbon-panel h2 {
+    font-size: 18px;
+  }
+
+  .carbon-summary-grid,
+  .carbon-waste-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .carbon-summary-card {
+    padding: 18px;
+  }
+
+  .carbon-waste-card {
+    padding: 18px;
+  }
+
+  .carbon-record-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .carbon-record-value {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .carbon-highlight-card {
+    padding: 19px;
+  }
+
+  .carbon-highlight-card strong {
+    font-size: 26px;
+  }
+
+  .carbon-panel-heading {
+    align-items: flex-start;
+  }
+}

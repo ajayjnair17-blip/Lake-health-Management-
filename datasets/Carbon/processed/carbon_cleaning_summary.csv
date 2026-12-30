@@ -1,0 +1,4 @@
+dataset,records,columns,duplicates_removed,missing_values,output_file
+reservoir,71,20,0,1,C:\Lake_Ecosystem_Project\datasets\Carbon\processed\reservoir_cleaned.csv
+downstream,57,7,0,40,C:\Lake_Ecosystem_Project\datasets\Carbon\processed\downstream_cleaned.csv
+depth_profiles,220,6,0,25,C:\Lake_Ecosystem_Project\datasets\Carbon\processed\depth_profiles_cleaned.csv

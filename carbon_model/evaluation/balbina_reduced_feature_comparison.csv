@@ -1,0 +1,57 @@
+gas,feature_group,model,number_of_features,features,MAE,RMSE,R2
+CO2,All 10 features,Mean baseline,10,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom; Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom; Depth_water; Transparency,1423.8159064492365,1789.8036386206047,-0.2705774445764576
+CO2,All 10 features,Ridge,10,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom; Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom; Depth_water; Transparency,1233.9723428926488,1577.0342512157513,-0.0717465921873287
+CO2,All 10 features,Random Forest,10,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom; Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom; Depth_water; Transparency,1295.8937502542199,1616.7542306123014,-0.05622944518078847
+CO2,All 10 features,Extra Trees,10,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom; Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom; Depth_water; Transparency,1274.7343416800727,1584.6722426997512,-0.002684856296739713
+CO2,Oxygen and temperature,Mean baseline,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,1423.8159064492365,1789.8036386206047,-0.2705774445764576
+CO2,Oxygen and temperature,Ridge,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,1189.499271508789,1475.1784094141924,0.11498392489071844
+CO2,Oxygen and temperature,Random Forest,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,1306.0779273086962,1568.3030924227867,0.008969077929938086
+CO2,Oxygen and temperature,Extra Trees,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,1218.3499928317528,1513.0635404918391,0.08945216333928444
+CO2,Oxygen only,Mean baseline,2,Conc_O2_surface; Conc_O2_bottom,1423.8159064492365,1789.8036386206047,-0.2705774445764576
+CO2,Oxygen only,Ridge,2,Conc_O2_surface; Conc_O2_bottom,1194.7774019989488,1489.5894546983175,0.10104331704545517
+CO2,Oxygen only,Random Forest,2,Conc_O2_surface; Conc_O2_bottom,1242.250299945447,1532.2183393220423,0.05606738122409503
+CO2,Oxygen only,Extra Trees,2,Conc_O2_surface; Conc_O2_bottom,1191.4696525995164,1486.1607450637819,0.1229046815874931
+CO2,Gas concentrations,Mean baseline,4,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom,1423.8159064492365,1789.8036386206047,-0.2705774445764576
+CO2,Gas concentrations,Ridge,4,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom,1489.8239909219726,1817.804607552273,-0.30702638078358346
+CO2,Gas concentrations,Random Forest,4,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom,1547.1129069161873,1886.2664620484345,-0.43152186035290896
+CO2,Gas concentrations,Extra Trees,4,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom,1496.47125630895,1850.2361717040126,-0.36906057028251965
+CO2,CH4 focused,Mean baseline,3,Conc_CH4_surface; T_water_surface; Conc_O2_surface,1423.8159064492365,1789.8036386206047,-0.2705774445764576
+CO2,CH4 focused,Ridge,3,Conc_CH4_surface; T_water_surface; Conc_O2_surface,1199.3112796396365,1478.9532793283604,0.12971888613742583
+CO2,CH4 focused,Random Forest,3,Conc_CH4_surface; T_water_surface; Conc_O2_surface,1289.4011923712967,1604.2036366974367,-0.03684046931452663
+CO2,CH4 focused,Extra Trees,3,Conc_CH4_surface; T_water_surface; Conc_O2_surface,1229.4437443753468,1530.6448983916082,0.07482577682796646
+CO2,CO2 focused,Mean baseline,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,1423.8159064492365,1789.8036386206047,-0.2705774445764576
+CO2,CO2 focused,Ridge,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,1189.499271508789,1475.1784094141924,0.11498392489071844
+CO2,CO2 focused,Random Forest,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,1306.0779273086962,1568.3030924227867,0.008969077929938086
+CO2,CO2 focused,Extra Trees,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,1218.3499928317528,1513.0635404918391,0.08945216333928444
+CO2,Temperature and depth,Mean baseline,3,T_water_surface; T_water_bottom; Depth_water,1423.8159064492365,1789.8036386206047,-0.2705774445764576
+CO2,Temperature and depth,Ridge,3,T_water_surface; T_water_bottom; Depth_water,1473.6029635279604,1868.5505797446344,-0.45839403258619693
+CO2,Temperature and depth,Random Forest,3,T_water_surface; T_water_bottom; Depth_water,1463.4787106063436,1860.8251417234446,-0.41099390220549525
+CO2,Temperature and depth,Extra Trees,3,T_water_surface; T_water_bottom; Depth_water,1405.5409054901118,1799.5599942618483,-0.29781762264988776
+CH4,All 10 features,Mean baseline,10,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom; Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom; Depth_water; Transparency,39.13491075876191,55.522892996654356,-0.26010127278683015
+CH4,All 10 features,Ridge,10,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom; Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom; Depth_water; Transparency,56.58237453567515,80.00354385465535,-2.754577589300271
+CH4,All 10 features,Random Forest,10,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom; Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom; Depth_water; Transparency,48.30154493575323,63.46686429233436,-1.0320414470641086
+CH4,All 10 features,Extra Trees,10,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom; Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom; Depth_water; Transparency,42.51739336006476,58.00711210396095,-0.5891424903199967
+CH4,Oxygen and temperature,Mean baseline,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,39.13491075876191,55.522892996654356,-0.26010127278683015
+CH4,Oxygen and temperature,Ridge,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,42.00736327000247,60.131955513712356,-0.6063718345068644
+CH4,Oxygen and temperature,Random Forest,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,49.22804798709008,69.07980517054493,-1.7977089662486434
+CH4,Oxygen and temperature,Extra Trees,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,41.84304234094979,59.89620601564477,-0.7716371462440903
+CH4,Oxygen only,Mean baseline,2,Conc_O2_surface; Conc_O2_bottom,39.13491075876191,55.522892996654356,-0.26010127278683015
+CH4,Oxygen only,Ridge,2,Conc_O2_surface; Conc_O2_bottom,40.42723183004671,57.1103521554547,-0.3643422067948275
+CH4,Oxygen only,Random Forest,2,Conc_O2_surface; Conc_O2_bottom,45.10265477916491,63.48812975765999,-0.9468308032717753
+CH4,Oxygen only,Extra Trees,2,Conc_O2_surface; Conc_O2_bottom,41.39085809003387,58.785153254576684,-0.5002279292643176
+CH4,Gas concentrations,Mean baseline,4,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom,39.13491075876191,55.522892996654356,-0.26010127278683015
+CH4,Gas concentrations,Ridge,4,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom,55.987287758272956,84.89242421731,-3.4623850830215472
+CH4,Gas concentrations,Random Forest,4,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom,41.13904834333967,56.16757985633855,-0.26679560611039943
+CH4,Gas concentrations,Extra Trees,4,Conc_CO2_surface; Conc_CH4_surface; Conc_CO2_bottom; Conc_CH4_bottom,40.26473723342714,55.53744028700088,-0.2503401017788214
+CH4,CH4 focused,Mean baseline,3,Conc_CH4_surface; T_water_surface; Conc_O2_surface,39.13491075876191,55.522892996654356,-0.26010127278683015
+CH4,CH4 focused,Ridge,3,Conc_CH4_surface; T_water_surface; Conc_O2_surface,47.663770933674314,67.34018088663268,-1.3108922017673277
+CH4,CH4 focused,Random Forest,3,Conc_CH4_surface; T_water_surface; Conc_O2_surface,45.86355159670531,60.70969660370779,-0.8434063189326612
+CH4,CH4 focused,Extra Trees,3,Conc_CH4_surface; T_water_surface; Conc_O2_surface,40.28625784198767,54.8909456514303,-0.3647530262381814
+CH4,CO2 focused,Mean baseline,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,39.13491075876191,55.522892996654356,-0.26010127278683015
+CH4,CO2 focused,Ridge,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,42.00736327000247,60.131955513712356,-0.6063718345068644
+CH4,CO2 focused,Random Forest,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,49.22804798709008,69.07980517054493,-1.7977089662486434
+CH4,CO2 focused,Extra Trees,4,Conc_O2_surface; Conc_O2_bottom; T_water_surface; T_water_bottom,41.84304234094979,59.89620601564477,-0.7716371462440903
+CH4,Temperature and depth,Mean baseline,3,T_water_surface; T_water_bottom; Depth_water,39.13491075876191,55.522892996654356,-0.26010127278683015
+CH4,Temperature and depth,Ridge,3,T_water_surface; T_water_bottom; Depth_water,40.5324812616836,57.24316332954353,-0.519954485945774
+CH4,Temperature and depth,Random Forest,3,T_water_surface; T_water_bottom; Depth_water,48.60211842528295,67.86867420216025,-1.8055489469265722
+CH4,Temperature and depth,Extra Trees,3,T_water_surface; T_water_bottom; Depth_water,43.3886493009095,61.090847916103186,-0.8754342453831528
